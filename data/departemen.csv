@@ -1,0 +1,5 @@
+departemen_id,nama_departemen,lokasi,manajer_id
+D10,Teknik,Jakarta,K001
+D20,Penjualan,Jakarta,K002
+D30,HR,Surabaya,K003
+D40,Marketing,Remote,K004

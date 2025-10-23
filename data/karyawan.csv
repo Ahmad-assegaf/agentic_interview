@@ -1,0 +1,12 @@
+karyawan_id,nama_lengkap,jabatan,gaji_bulanan,tanggal_bergabung,status_karyawan,departemen_id
+K001,Budi Santoso,Head of Engineering,75000000,2018-01-10,Permanen,D10
+K002,Citra Lestari,Head of Sales,70000000,2019-05-20,Permanen,D20
+K003,Doni Firmansyah,HR Manager,60000000,2020-02-15,Permanen,D30
+K004,Eka Wijaya,Marketing Lead,65000000,2021-11-01,Permanen,D40
+K005,Fajar Nugroho,Senior Developer,50000000,2020-03-01,Permanen,D10
+K006,Gita Permata,Junior Developer,30000000,2023-07-15,Kontrak,D10
+K007,Haris Maulana,Sales Executive,45000000,2021-04-10,Permanen,D20
+K008,Indah Cahyani,Sales Executive,42000000,2022-08-01,Permanen,D20
+K009,Jaya Wijaya,Sales Support,25000000,2023-01-20,Kontrak,D20
+K010,Kiki Amalia,HR Specialist,35000000,2022-05-05,Permanen,D30
+K011,Lintang Pratiwi,Content Strategist,40000000,2022-09-10,Permanen,D40
